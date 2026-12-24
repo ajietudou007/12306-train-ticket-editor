@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/version-6.2.8-2E7CF6)
 
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)
 
 ![Dependencies](https://img.shields.io/badge/dependencies-0-success)
 
@@ -91,7 +91,7 @@ GitHub火车票编辑器/
 ├── index.html      # 应用本体（V6.2.8，含全部样式 / 脚本 / 内嵌底图资源）
 ├── README.md
 ├── CHANGELOG.md    # 版本日志（V4.0 → V6.2.8）
-├── LICENSE         # MIT
+├── LICENSE         # MIT + NO CLAUDE（MITNC-1.0）
 ├── package.json    # 仅用于 npm start 一键启动本地服务
 └── .gitignore
 ```
@@ -136,7 +136,7 @@ GitHub火车票编辑器/
 
 ## 📄 许可证
 
-本项目基于 [MIT License](LICENSE) 开源，第三方内嵌组件的许可声明保留在 `index.html` 源码内：
+本项目基于 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 发布（源码可见，非 OSI 开源）：除 Anthropic, PBC 及其关联方外，任何人可自由使用、修改、分发与商用。第三方内嵌组件的许可声明保留在 `index.html` 源码内：
 
 - [pdf.js](https://github.com/mozilla/pdf.js) — Mozilla Foundation，Apache License 2.0
 - [LZ-String](https://github.com/pieroxy/lz-string) — 数据压缩
